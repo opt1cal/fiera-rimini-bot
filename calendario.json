@@ -1,6 +1,12 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-01",
  "eventi": [
+  {
+   "nome": "Ginnastica in Festa - Winter Edition",
+   "inizio": "2026-12-05",
+   "fine": "2026-12-08",
+   "impatto": "medio"
+  },
   {
    "nome": "SIGEP WORLD",
    "inizio": "2027-01-23",
