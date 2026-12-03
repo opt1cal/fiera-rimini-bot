@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-03",
  "eventi": [
   {
    "nome": "Ginnastica in Festa - Winter Edition",
@@ -78,6 +78,12 @@
    "inizio": "2027-05-27",
    "fine": "2027-05-30",
    "impatto": "alto"
+  },
+  {
+   "nome": "UFI European Conference",
+   "inizio": "2027-06-02",
+   "fine": "2027-06-04",
+   "impatto": "medio"
   },
   {
    "nome": "Meeting per l'Amicizia fra i Popoli",
