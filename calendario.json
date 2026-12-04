@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-04",
  "eventi": [
   {
    "nome": "Ginnastica in Festa - Winter Edition",
@@ -57,6 +57,12 @@
   },
   {
    "nome": "FIERAVICOLA",
+   "inizio": "2027-04-20",
+   "fine": "2027-04-22",
+   "impatto": "medio"
+  },
+  {
+   "nome": "Growtech Europe",
    "inizio": "2027-04-20",
    "fine": "2027-04-22",
    "impatto": "medio"
