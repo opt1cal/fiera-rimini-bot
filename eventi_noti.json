@@ -52,7 +52,7 @@
    "nome": "HYPE",
    "inizio": "2027-03-10",
    "fine": "2027-03-12",
-   "assenze": 1
+   "assenze": 2
   },
   {
    "nome": "KEY",
@@ -152,6 +152,7 @@
   }
  ],
  "annullati": [
-  "Enada Primavera|2027-05-04"
+  "Enada Primavera|2027-05-04",
+  "HYPE|2027-03-10"
  ]
 }
